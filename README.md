@@ -54,7 +54,7 @@ The application follows a **component-based architecture** with clear separation
 - **Container/Presentational Components**: Separation of logic and UI
 - **State Lifting**: Managing shared state at appropriate levels
 - **Controlled Components**: Form inputs managed by React state
-- **Props Drilling**: Data flow from parent to child components
+- **Unidirectional Data Flow**: Props passed from parent to child components
 - **Custom Hooks**: useState and useEffect for side effects and state management
 
 ### Project Structure
@@ -158,8 +158,8 @@ npm test
 ### Code Quality & Best Practices
 - **Modular Component Design**: Reusable components with single responsibility
 - **CSS Modules**: Scoped styling to prevent conflicts
-- **Prop Validation**: Type checking with PropTypes (implicit via JSX)
-- **Error Handling**: Try-catch blocks and error boundaries
+- **Clean Code**: Readable and maintainable component structure
+- **Error Handling**: Catch blocks for async operations
 - **Loading States**: User feedback during async operations
 - **Form Validation**: Budget and cost constraint enforcement
 
